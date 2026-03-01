@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f6f9;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 8%;
+    background: #0a1f44;
+    color: white;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 40px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+}
+
+.nav-links a:hover,
+.nav-links .active {
+    color: gold;
+}
+
+/* Hero */
+.invest-hero {
+    text-align: center;
+    padding: 70px 20px;
+    background: linear-gradient(to right, #0a1f44, #123d8b);
+    color: white;
+}
+
+.invest-hero h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+/* Investment Section */
+.invest-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 60px 8%;
+    flex-wrap: wrap;
+}
+
+/* Form */
+.invest-form {
+    flex: 1;
+    min-width: 280px;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.invest-form h2 {
+    margin-bottom: 20px;
+    color: #0a1f44;
+}
+
+.invest-form form {
+    display: flex;
+    flex-direction: column;
+}
+
+.invest-form label {
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.invest-form input,
+.invest-form select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.invest-form button {
+    margin-top: 20px;
+    padding: 12px;
+    border: none;
+    background: gold;
+    color: black;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.invest-form button:hover {
+    background: orange;
+}
+
+/* Info Section */
+.invest-info {
+    flex: 1;
+    min-width: 280px;
+}
+
+.invest-info h2 {
+    margin-bottom: 15px;
+    color: #0a1f44;
+}
+
+.invest-info ul {
+    list-style: none;
+}
+
+.invest-info ul li {
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #0a1f44;
+    color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .invest-container {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        display: none;
+    }
+}
